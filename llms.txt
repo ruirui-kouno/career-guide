@@ -1,0 +1,12 @@
+# 転職エージェントの選び方ガイド
+
+> 転職エージェントの特化型・総合型の違いと職種別の探し方を整理したガイド。紹介サービスの条件は各公式サイトで確認した日付をページ内に明記し、広告リンクにはPR表記と rel="sponsored" を付けている。
+
+## 柱ページ
+- [トップ](https://ruirui-kouno.github.io/career-guide/): 特化型・総合型の違いと選び方の全体像
+- [サービス比較](https://ruirui-kouno.github.io/career-guide/compare.html): 職種対応の比較表
+- [薬剤師の転職](https://ruirui-kouno.github.io/career-guide/pharmacist.html)
+- [エンジニアの転職](https://ruirui-kouno.github.io/career-guide/engineer.html)
+- [専門職の転職](https://ruirui-kouno.github.io/career-guide/specialist.html)
+- [よくある質問](https://ruirui-kouno.github.io/career-guide/faq.html)
+- [運営者情報](https://ruirui-kouno.github.io/career-guide/about.html)
